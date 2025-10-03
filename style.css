@@ -1,0 +1,138 @@
+/* ===== Font & Reset ===== */
+body {
+    font-family: 'scripter', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* ===== Body per halaman ===== */
+body.home { background-color: #c5d2db; }
+body.about { background-color: #c5919d; }
+body.fasilitas { background-color: #7bd4cc; }
+
+/* ===== Header ===== */
+header h1 {
+    font-family: 'engish', sans-serif;
+    color: #003366;
+    font-size: 3em;
+    margin: 20px 0;
+}
+
+/* ===== Navigasi ===== */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #66b3ff;
+    color: white;
+    border-radius: 5px;
+}
+
+/* ===== Paragraf ===== */
+main p {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+}
+
+/* ===== About / Misi ===== */
+main ol {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    padding-left: 40px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+main ol li {
+    margin-bottom: 10px;
+}
+
+/* ===== Home / Intro Gambar ===== */
+.intro img {
+    width: 400px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* ===== Fasilitas / Tabel ===== */
+.fasilitas-img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    text-align: center;
+}
+
+table td {
+    padding: 10px;
+    font-weight: 600;
+}
+
+/* ===== Animasi ===== */
+
+/* --- Home: fade-up --- */
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1.2s forwards;
+}
+
+/* --- About: slide dari kiri --- */
+.slide-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideLeft 1s forwards;
+}
+
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 0.6s; }
+.delay-3 { animation-delay: 0.9s; }
+.delay-4 { animation-delay: 1.2s; }
+
+/* --- Fasilitas: scale-up --- */
+.scale-up {
+    opacity: 0;
+    transform: scale(0.8);
+    animation: scaleUp 1s forwards;
+}
+
+@keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideLeft {
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleUp {
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* ===== Footer ===== */
+footer {
+    margin: 40px 0;
+    color: #003366;
+    font-weight: 600;
+}
